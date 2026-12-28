@@ -2,6 +2,26 @@
 
 All notable changes to this theme are documented here.
 
+## [3.0.3] - 2026-12-28
+
+### Changed
+- Improved contrast for comments, punctuation, inlay hints, code lens, line numbers,
+  inactive tabs, breadcrumbs, input placeholders, ignored files, inactive activity bar
+  icons, the inactive title bar and disabled text.
+- Terminal bright black is lighter, so shell autosuggestions are easier to read.
+- `const` variables in JavaScript and TypeScript now use the normal variable colour
+  instead of amber when semantic highlighting is on.
+- Deprecated syntax is now muted with a strikethrough instead of error red.
+
+### Fixed
+- Plain arguments in Python and C calls are no longer coloured like functions when semantic
+  highlighting is unavailable.
+- Lowered the minimum VS Code version to 1.75. This was announced in 3.0.2 but not
+  included in that release.
+- Added the `license`, `bugs`, `homepage` and `galleryBanner` fields and the new
+  Marketplace description, also announced in 3.0.2 but not included.
+- Updated the README and repository links to use the Softnight name.
+
 ## [3.0.2] - 2026-11-08
 
 ### Changed

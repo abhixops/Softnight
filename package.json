@@ -1,14 +1,23 @@
 {
   "name": "sniperxjohn",
   "displayName": "Softnight",
-  "description": "Hi! I made this colour theme based on colour pallets which my eyes feels comfortable to see. This theme I made for my own personal use. So there will be no frequent updates.",
+  "description": "A soft, dark indigo colour theme tuned for long coding sessions and comfortable eyes.",
   "icon": "assets/peep.png",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "author": "asabhi6776",
+  "license": "MIT",
   "publisher": "asabhi6776",
   "repository": {
     "type": "git",
-    "url": "https://github.com/abhixops/sniperxjohn"
+    "url": "https://github.com/abhixops/softnight"
+  },
+  "bugs": {
+    "url": "https://github.com/abhixops/softnight/issues"
+  },
+  "homepage": "https://github.com/abhixops/softnight#readme",
+  "galleryBanner": {
+    "color": "#151b28",
+    "theme": "dark"
   },
   "keywords": [
     "theme",
@@ -21,7 +30,7 @@
     "softnight-color-theme"
   ],
   "engines": {
-    "vscode": "^1.140.0"
+    "vscode": "^1.75.0"
   },
   "categories": [
     "Themes"
