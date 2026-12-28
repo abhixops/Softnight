@@ -2,6 +2,19 @@
 
 All notable changes to this theme are documented here.
 
+## [3.1.0] - 2026-12-28
+
+### Added
+- Softnight colours for areas that previously used VS Code defaults:
+  - Chat, inline chat, inline edit suggestions and ghost text.
+  - Terminal search matches, command markers and sticky scroll hover.
+  - Test results and coverage, notebooks, and debug icons, values and stack frames.
+  - Source control graph, merge editor, multi-file diffs and moved code.
+  - Settings editor, status bar errors and warnings, and problem colours in lists.
+  - Charts, overview ruler marks, inline code, keyboard shortcut labels and badges.
+- Outline and autocomplete icon colours for constructors, enums, enum members,
+  events and fields.
+
 ## [3.0.3] - 2026-12-28
 
 ### Changed
